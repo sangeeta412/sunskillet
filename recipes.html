@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes - SunSkillet</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>SunSkillet</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="caring.html">Caring</a></li>
+                <li><a href="recipes.html" class="active">Recipes</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Recipes</h1>
+            <p>Delicious dishes made with SunSkillet cookware</p>
+        </div>
+    </section>
+
+    <section class="recipes-content">
+        <div class="container">
+            <div class="recipe-filters">
+                <button class="filter-btn active" data-filter="all">All Recipes</button>
+                <button class="filter-btn" data-filter="skillet">Skillet</button>
+                <button class="filter-btn" data-filter="dutch-oven">Dutch Oven</button>
+            </div>
+
+            <div class="recipes-grid">
+                <div class="recipe-card" data-category="skillet">
+                    <div class="recipe-image-placeholder">
+                        <span>Perfect Steak</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h2>Perfect Cast Iron Steak</h2>
+                        <p class="recipe-meta">Cookware: 10" Skillet | Time: 20 min</p>
+                        <p class="recipe-description">Achieve restaurant-quality sear with this foolproof method using your cast iron skillet.</p>
+                        <button class="recipe-toggle">View Recipe</button>
+                        <div class="recipe-details">
+                            <h3>Ingredients</h3>
+                            <ul>
+                                <li>2 ribeye or NY strip steaks (1.5" thick)</li>
+                                <li>2 tbsp high-smoke point oil (avocado or grapeseed)</li>
+                                <li>2 tbsp butter</li>
+                                <li>3 garlic cloves, smashed</li>
+                                <li>2 sprigs fresh rosemary</li>
+                                <li>Salt and freshly ground black pepper</li>
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Remove steaks from refrigerator 30 minutes before cooking. Pat dry and season generously with salt and pepper.</li>
+                                <li>Preheat your 10" SunSkillet over medium-high heat for 5 minutes until very hot.</li>
+                                <li>Add oil to the hot skillet. When oil shimmers, add steaks and sear for 4-5 minutes without moving.</li>
+                                <li>Flip steaks and add butter, garlic, and rosemary. Tilt pan and baste steaks with butter for 3-4 minutes.</li>
+                                <li>For medium-rare, cook until internal temperature reaches 130°F. Remove and rest 5 minutes before serving.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="dutch-oven">
+                    <div class="recipe-image-placeholder">
+                        <span>Artisan Bread</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h2>No-Knead Artisan Bread</h2>
+                        <p class="recipe-meta">Cookware: 6 Qt Dutch Oven | Time: 3 hours</p>
+                        <p class="recipe-description">Crusty, golden bread with a chewy interior - perfect for your enamel dutch oven.</p>
+                        <button class="recipe-toggle">View Recipe</button>
+                        <div class="recipe-details">
+                            <h3>Ingredients</h3>
+                            <ul>
+                                <li>3 cups (360g) all-purpose flour</li>
+                                <li>1.5 tsp salt</li>
+                                <li>0.5 tsp active dry yeast</li>
+                                <li>1.5 cups warm water (110°F)</li>
+                                <li>Cornmeal or parchment paper</li>
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Mix flour, salt, and yeast in a large bowl. Add warm water and stir until shaggy dough forms.</li>
+                                <li>Cover and let rise at room temperature for 12-18 hours until doubled and bubbly.</li>
+                                <li>Preheat oven to 450°F with your 6 qt Dutch Oven inside for 30 minutes.</li>
+                                <li>Turn dough onto floured surface, shape into a ball, and place on parchment or cornmeal-dusted surface.</li>
+                                <li>Carefully remove hot Dutch Oven, place dough inside, cover with lid, and bake 30 minutes.</li>
+                                <li>Remove lid and bake 15 more minutes until golden brown. Cool on wire rack before slicing.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="skillet">
+                    <div class="recipe-image-placeholder">
+                        <span>Cornbread</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h2>Cast Iron Cornbread</h2>
+                        <p class="recipe-meta">Cookware: 10" Skillet | Time: 30 min</p>
+                        <p class="recipe-description">Golden, crispy-edged cornbread that's perfect straight from the skillet.</p>
+                        <button class="recipe-toggle">View Recipe</button>
+                        <div class="recipe-details">
+                            <h3>Ingredients</h3>
+                            <ul>
+                                <li>1.5 cups cornmeal</li>
+                                <li>1 cup all-purpose flour</li>
+                                <li>2 tbsp sugar</li>
+                                <li>1 tbsp baking powder</li>
+                                <li>1 tsp salt</li>
+                                <li>1.25 cups buttermilk</li>
+                                <li>2 large eggs</li>
+                                <li>6 tbsp butter, melted</li>
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Preheat oven to 425°F. Place 10" skillet in oven while preheating.</li>
+                                <li>Whisk together cornmeal, flour, sugar, baking powder, and salt in a large bowl.</li>
+                                <li>In another bowl, mix buttermilk, eggs, and 4 tbsp melted butter.</li>
+                                <li>Combine wet and dry ingredients until just mixed (don't overmix).</li>
+                                <li>Carefully remove hot skillet, add remaining 2 tbsp butter, swirl to coat.</li>
+                                <li>Pour batter into hot skillet and bake 20-25 minutes until golden and toothpick comes out clean.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="dutch-oven">
+                    <div class="recipe-image-placeholder">
+                        <span>Beef Stew</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h2>Classic Beef Stew</h2>
+                        <p class="recipe-meta">Cookware: 6 Qt Dutch Oven | Time: 2.5 hours</p>
+                        <p class="recipe-description">Tender, flavorful beef stew that showcases your Dutch Oven's braising capabilities.</p>
+                        <button class="recipe-toggle">View Recipe</button>
+                        <div class="recipe-details">
+                            <h3>Ingredients</h3>
+                            <ul>
+                                <li>2 lbs beef chuck, cut into 1" cubes</li>
+                                <li>2 tbsp olive oil</li>
+                                <li>1 large onion, diced</li>
+                                <li>3 carrots, sliced</li>
+                                <li>2 celery stalks, sliced</li>
+                                <li>3 garlic cloves, minced</li>
+                                <li>2 tbsp tomato paste</li>
+                                <li>4 cups beef broth</li>
+                                <li>1 cup red wine</li>
+                                <li>2 bay leaves</li>
+                                <li>1 tsp thyme</li>
+                                <li>Salt and pepper</li>
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Season beef with salt and pepper. Heat oil in Dutch Oven over medium-high heat.</li>
+                                <li>Sear beef in batches until browned on all sides. Remove and set aside.</li>
+                                <li>Add onion, carrots, and celery. Cook 5 minutes until softened.</li>
+                                <li>Add garlic and tomato paste, cook 1 minute. Add wine and scrape up browned bits.</li>
+                                <li>Return beef, add broth, bay leaves, and thyme. Bring to boil, then reduce to simmer.</li>
+                                <li>Cover and simmer 2 hours until beef is tender. Season to taste and serve.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="skillet">
+                    <div class="recipe-image-placeholder">
+                        <span>Fried Chicken</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h2>Crispy Fried Chicken</h2>
+                        <p class="recipe-meta">Cookware: 10" Skillet | Time: 45 min</p>
+                        <p class="recipe-description">Extra crispy fried chicken with the perfect golden crust, thanks to even heat distribution.</p>
+                        <button class="recipe-toggle">View Recipe</button>
+                        <div class="recipe-details">
+                            <h3>Ingredients</h3>
+                            <ul>
+                                <li>8 pieces chicken (thighs and drumsticks)</li>
+                                <li>2 cups buttermilk</li>
+                                <li>2 cups all-purpose flour</li>
+                                <li>1 tbsp paprika</li>
+                                <li>1 tsp garlic powder</li>
+                                <li>1 tsp onion powder</li>
+                                <li>1 tsp salt</li>
+                                <li>0.5 tsp cayenne pepper</li>
+                                <li>Vegetable oil for frying</li>
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Marinate chicken in buttermilk for at least 2 hours (or overnight).</li>
+                                <li>Mix flour and spices in a large bowl. Remove chicken from buttermilk, letting excess drip off.</li>
+                                <li>Coat chicken in flour mixture, shaking off excess.</li>
+                                <li>Heat 1" of oil in your 10" skillet to 350°F over medium heat.</li>
+                                <li>Fry chicken in batches, 6-8 minutes per side until golden and internal temp reaches 165°F.</li>
+                                <li>Drain on wire rack. Serve hot.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="dutch-oven">
+                    <div class="recipe-image-placeholder">
+                        <span>Chicken & Rice</span>
+                    </div>
+                    <div class="recipe-content">
+                        <h2>One-Pot Chicken and Rice</h2>
+                        <p class="recipe-meta">Cookware: 6 Qt Dutch Oven | Time: 1 hour</p>
+                        <p class="recipe-description">Comforting one-pot meal with tender chicken and perfectly cooked rice.</p>
+                        <button class="recipe-toggle">View Recipe</button>
+                        <div class="recipe-details">
+                            <h3>Ingredients</h3>
+                            <ul>
+                                <li>4 bone-in, skin-on chicken thighs</li>
+                                <li>1.5 cups long-grain rice</li>
+                                <li>1 onion, diced</li>
+                                <li>3 garlic cloves, minced</li>
+                                <li>2.5 cups chicken broth</li>
+                                <li>1 tsp turmeric</li>
+                                <li>0.5 tsp cumin</li>
+                                <li>Salt and pepper</li>
+                                <li>2 tbsp olive oil</li>
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Season chicken with salt and pepper. Heat oil in Dutch Oven over medium-high.</li>
+                                <li>Sear chicken skin-side down until golden, 5-6 minutes. Flip and cook 3 minutes. Remove.</li>
+                                <li>Add onion, cook until soft. Add garlic, rice, and spices, stir 1 minute.</li>
+                                <li>Add broth, bring to boil. Return chicken skin-side up on top of rice.</li>
+                                <li>Cover and reduce heat to low. Simmer 25 minutes until rice is tender and liquid absorbed.</li>
+                                <li>Let rest 10 minutes covered. Fluff rice and serve.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SunSkillet</h3>
+                    <p>Crafting premium cast iron cookware for the modern kitchen.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="caring.html">Care Instructions</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@sunskillet.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SunSkillet. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
